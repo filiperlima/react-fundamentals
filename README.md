@@ -1,0 +1,1 @@
+A calculator app developed during the React Fundamentals module of the Ignite course. The project focuses on structuring React applications, creating reusable components, working with JSX and props, and styling the interface with TailwindCSS. It serves as a hands-on exercise to apply the core concepts of React in a real project.
