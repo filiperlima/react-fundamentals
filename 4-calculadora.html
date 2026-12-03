@@ -128,7 +128,7 @@
         { input: "7" },
         { input: "8" },
         { input: "9" },
-        { input: "x", variant: "primary" }
+        { input: "*", variant: "primary" }
       ],
       [
         { input: "4" },
@@ -185,7 +185,7 @@
 
         if (input === "CE") {
           setResult("");
-          setOperation(operation.slice(0, -2))
+          setOperation(operation.slice(0, -1))
           return
         }
 
@@ -199,7 +199,12 @@
         }
 
         if (result) {
-          setRes(result);
+          setOperation(isNaN(input) 
+            ? `${result}${input}`
+            : input)
+          setResult("")
+          
+          return;
         }
 
         if (input === ',' && !operation.endsWith(',')) {
@@ -209,7 +214,7 @@
         }
 
         setOperation(
-          `${operation}${operation.endsWith(',') ? "" : " "}${input}`
+          `${operation}${input}`
         )
       }
 
