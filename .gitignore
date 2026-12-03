@@ -1,6 +1,7 @@
-1-hello-world.html
-2-componentes.html
-3-propriedades.html
+*
 
-.DS_Store
-.vscode/
+!.gitignore
+
+!0-modelo.html
+!4-calculadora.html
+!tailwind.config.js
